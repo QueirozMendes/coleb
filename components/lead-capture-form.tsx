@@ -37,7 +37,7 @@ export function LeadCaptureForm() {
 
   if (status === 'success') {
     return (
-      <div className="flex min-h-[430px] flex-col justify-between rounded-[2rem] border border-border/70 bg-card p-7 shadow-2xl shadow-black/10 sm:p-10">
+      <div className="flex min-h-[390px] w-full min-w-0 flex-col justify-between rounded-[1.5rem] border border-border/70 bg-card p-5 shadow-2xl shadow-black/10 sm:min-h-[430px] sm:rounded-[2rem] sm:p-10">
         <div className="flex size-12 items-center justify-center rounded-full bg-primary text-primary-foreground">
           <Check aria-hidden="true" />
         </div>
@@ -52,7 +52,7 @@ export function LeadCaptureForm() {
   }
 
   return (
-    <form onSubmit={handleSubmit} className="rounded-[2rem] border border-border/70 bg-card p-6 shadow-2xl shadow-black/10 sm:p-8">
+    <form onSubmit={handleSubmit} className="w-full min-w-0 rounded-[1.5rem] border border-border/70 bg-card p-5 shadow-2xl shadow-black/10 sm:rounded-[2rem] sm:p-8">
       <div className="mb-7">
         <p className="mb-2 text-xs font-semibold uppercase tracking-[0.2em] text-muted-foreground">Vamos conversar</p>
         <h2 className="text-2xl font-medium tracking-[-0.035em] text-foreground">Conte um pouco sobre você.</h2>
