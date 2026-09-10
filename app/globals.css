@@ -19,11 +19,13 @@
   --color-destructive: var(--destructive);
   --color-brand-blue: var(--brand-blue);
   --color-brand-green: var(--brand-green);
+  --color-brand-yellow: var(--brand-yellow);
 }
 
 :root {
   color-scheme: light;
   --background: oklch(0.985 0.006 250);
+  --brand-yellow: oklch(0.82 0.17 88);
   --foreground: oklch(0.17 0.03 253);
   --card: oklch(1 0 0);
   --primary: oklch(0.21 0.05 252);
@@ -41,7 +43,7 @@
 @layer base {
   * { @apply border-border outline-ring/50; }
   html { scroll-behavior: smooth; }
-  body { @apply bg-background text-foreground font-sans; }
+  body { @apply bg-background text-foreground font-sans; background-image: radial-gradient(circle at 12% 12%, color-mix(in oklab, var(--brand-blue) 7%, transparent), transparent 28rem), radial-gradient(circle at 88% 78%, color-mix(in oklab, var(--brand-green) 6%, transparent), transparent 30rem), radial-gradient(circle at 58% 0%, color-mix(in oklab, var(--brand-yellow) 5%, transparent), transparent 24rem); }
 }
 
 @keyframes fade-up { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
