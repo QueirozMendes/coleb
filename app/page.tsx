@@ -8,7 +8,7 @@ export default function Page() {
     <main className="min-h-screen overflow-hidden bg-background text-foreground">
       <section className="relative flex min-h-screen flex-col">
         <header className="relative z-10 mx-auto flex w-full max-w-7xl items-center justify-between px-4 py-5 sm:px-6 sm:py-7 lg:px-10">
-          <a href="#inicio" aria-label="COLEB início" className="block w-[9.5rem] sm:w-52"><img src={logoUrl} alt="COLEB — Conselho de Líderes Evangélicos no Brasil" className="block h-auto w-full object-contain" /></a>
+          <a href="#inicio" aria-label="COLEB início" className="flex h-14 max-w-[58vw] items-center sm:h-16 sm:max-w-none"><img src={logoUrl} alt="COLEB — Conselho de Líderes Evangélicos no Brasil" className="block h-full w-auto max-w-full object-contain" /></a>
           <a href="#contato" className="hidden items-center gap-2 text-sm font-semibold text-foreground transition-opacity hover:opacity-60 sm:flex">Fale conosco <ArrowUpRight aria-hidden="true" /></a>
         </header>
 
