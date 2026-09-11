@@ -6,16 +6,17 @@ function doPost(e) {
     const sheet = SpreadsheetApp.getActiveSpreadsheet().getSheetByName(SHEET_NAME) || SpreadsheetApp.getActiveSpreadsheet().insertSheet(SHEET_NAME)
 
     if (sheet.getLastRow() === 0) {
-      sheet.appendRow(['Data', 'Nome', 'E-mail', 'Instituição', 'Função', 'Mensagem'])
+      sheet.appendRow(['Data', 'Nome completo', 'E-mail', 'WhatsApp', 'Cargo Ministerial', 'Igreja', 'Endereço'])
     }
 
     sheet.appendRow([
       new Date(),
       data.name || '',
       data.email || '',
-      data.organization || '',
+      data.whatsapp || '',
       data.role || '',
-      data.message || '',
+      data.church || '',
+      data.address || '',
     ])
 
     return ContentService
