@@ -1,5 +1,4 @@
 const SHEET_NAME = 'Leads'
-const GOOGLE_SHEETS_ENDPOINT = 'script.google.com/macros/s/AKfycbyUnA8FDNYpMeSwSSLy-PbqS7ATabYBgB8kcorXtpw0bGlAOeM-7_uEBU4FJzlGYbF0/exec'
 
 function doPost(e) {
   try {
