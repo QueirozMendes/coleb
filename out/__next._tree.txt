@@ -1,5 +1,5 @@
-:HL["/_next/static/chunks/09-59z99jp5qs.css","style"]
+:HL["/_next/static/chunks/3zukrz_zsq3wo.css","style"]
 :HL["/_next/static/media/caa3a2e1cccd8315-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-zVXDYTU6Wh9YZEVT2XQaxNKC7zSdqt.png","image"]
 :HL["https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Design%20sem%20nome-VxFaY29xAaIL4Z8Q8388diK6nRmMVI.png","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"jqSMT6UHddNh1LiB9Xk6t"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"XF9J-GY-5l4yMJBeyDkvf"}

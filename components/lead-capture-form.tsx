@@ -3,7 +3,7 @@
 import { useState } from 'react'
 import { ArrowUpRight, Check, LoaderCircle } from 'lucide-react'
 
-const GOOGLE_SHEETS_ENDPOINT = ''
+const GOOGLE_SHEETS_ENDPOINT = 'https://script.google.com/macros/s/AKfycbyUnA8FDNYpMeSwSSLy-PbqS7ATabYBgB8kcorXtpw0bGlAOeM-7_uEBU4FJzlGYbF0/exec'
 const initialForm = { name: '', email: '', whatsapp: '', role: '', church: '', address: '' }
 
 export function LeadCaptureForm() {
